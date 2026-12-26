@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PrivacyVeil — Local Screen-Share Redactor for Chrome</title>
+    <meta name="description" content="Auto-blur or cleanly dummy-replace emails, revenue, phones, and API keys before Zoom, Meet, Loom, or screenshots. 100% local in Chrome." />
+    <link rel="icon" type="image/png" href="icons/icon-128.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="site-header">
+        <a class="brand" href="index.html">
+          <img src="icons/icon-128.png" width="26" height="26" alt="" />
+          <span>PrivacyVeil</span>
+        </a>
+        <nav class="nav">
+          <a href="#pricing" data-i18n="navPricing">Pricing</a>
+          <a href="privacy.html" data-i18n="navPrivacy">Privacy</a>
+          <button type="button" class="lang-toggle" id="langBtn">日本語</button>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero">
+          <h1 data-i18n="heroTitle">Share your screen.<br/>Never your private data.</h1>
+          <p data-i18n="heroDesc">
+            A lightweight Chrome extension that blurs, redacts, or replaces emails, revenue figures, phone numbers, postal codes, and API keys before Zoom, Meet, or Loom — processed 100% locally in your browser.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#install" data-i18n="heroCta">Install on Chrome</a>
+            <span class="meta-note" data-i18n="heroMeta">Free core · 0 bytes uploaded · MV3</span>
+          </div>
+        </section>
+
+        <figure class="showcase">
+          <img src="assets/hero.png" alt="PrivacyVeil before and after Clean Demo Mode comparison" />
+        </figure>
+
+        <section class="section" id="features">
+          <h2 data-i18n="featHeading">How it works</h2>
+          <ul class="spec-list">
+            <li>
+              <span class="spec-key" data-i18n="f1k">100% local processing</span>
+              <span class="spec-val" data-i18n="f1v">No page content, screenshots, emails, or URLs leave your browser. No analytics or remote code.</span>
+            </li>
+            <li>
+              <span class="spec-key" data-i18n="f2k">Non-destructive overlays</span>
+              <span class="spec-val" data-i18n="f2v">CSS blur, solid cover, or realistic dummy replacement without mutating input values or breaking SPA state. Restore cleanly anytime.</span>
+            </li>
+            <li>
+              <span class="spec-key" data-i18n="f3k">Stays ON across pages</span>
+              <span class="spec-val" data-i18n="f3v">Opt-in session mode keeps redaction active across links, dynamic SPA updates, hard reloads, and tab switches.</span>
+            </li>
+            <li>
+              <span class="spec-key" data-i18n="f4k">Japan &amp; global formats</span>
+              <span class="spec-val" data-i18n="f4v">JPY (¥/円), USD/EUR/GBP, JP &amp; US phone numbers, JP postal codes, OpenAI/GitHub/AWS/Stripe/Slack/JWT tokens, Luhn-verified cards, IPv4, and custom keywords.</span>
+            </li>
+            <li>
+              <span class="spec-key" data-i18n="f5k">Keyboard first</span>
+              <span class="spec-val" data-i18n="f5v">Alt+Shift+V toggles the veil immediately. Alt+Shift+P opens the click-to-mask element picker.</span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="section" id="pricing">
+          <h2 data-i18n="priceHeading">Pricing</h2>
+          <div class="pricing-row">
+            <span data-i18n="pFree"><strong>Free</strong> — core auto-mask (5 scans/day) &amp; Keep ON across pages</span>
+          </div>
+          <div class="pricing-row" style="margin-top:8px;">
+            <span data-i18n="pPro"><strong>Pro</strong> — $4.99 / mo · $29 / yr · $39 lifetime</span>
+          </div>
+          <p class="pricing-sub" data-i18n="pSub">
+            Includes a 7-day free Pro trial with no credit card required. Unlocks Clean Demo (Dummy) mode, Tab cloak, unlimited scans, Postal JP / Cards / IPv4, custom keywords, and per-site auto-protect.
+          </p>
+        </section>
+
+        <section class="section" id="install">
+          <h2 data-i18n="installHeading">Availability</h2>
+          <p class="pricing-sub" style="margin-top:0;font-size:14.5px;color:var(--ink-secondary);" data-i18n="installDesc">
+            Coming to the Chrome Web Store. Checkout and license keys are handled by Polar.sh.
+          </p>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>© PrivacyVeil</span>
+        <div style="display:flex;gap:16px;">
+          <a href="privacy.html" data-i18n="navPrivacy">Privacy Policy</a>
+          <a href="https://github.com/gongonr/privacy-veil/issues" target="_blank" rel="noopener noreferrer" data-i18n="navSupport">Support</a>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      const COPY = {
+        en: {
+          navPricing: 'Pricing',
+          navPrivacy: 'Privacy',
+          navSupport: 'Support',
+          heroTitle: 'Share your screen.<br/>Never your private data.',
+          heroDesc: 'A lightweight Chrome extension that blurs, redacts, or replaces emails, revenue figures, phone numbers, postal codes, and API keys before Zoom, Meet, or Loom — processed 100% locally in your browser.',
+          heroCta: 'Install on Chrome',
+          heroMeta: 'Free core · 0 bytes uploaded · MV3',
+          featHeading: 'How it works',
+          f1k: '100% local processing',
+          f1v: 'No page content, screenshots, emails, or URLs leave your browser. No analytics or remote code.',
+          f2k: 'Non-destructive overlays',
+          f2v: 'CSS blur, solid cover, or realistic dummy replacement without mutating input values or breaking SPA state. Restore cleanly anytime.',
+          f3k: 'Stays ON across pages',
+          f3v: 'Opt-in session mode keeps redaction active across links, dynamic SPA updates, hard reloads, and tab switches.',
+          f4k: 'Japan & global formats',
+          f4v: 'JPY (¥/円), USD/EUR/GBP, JP & US phone numbers, JP postal codes, OpenAI/GitHub/AWS/Stripe/Slack/JWT tokens, Luhn-verified cards, IPv4, and custom keywords.',
+          f5k: 'Keyboard first',
+          f5v: 'Alt+Shift+V toggles the veil immediately. Alt+Shift+P opens the click-to-mask element picker.',
+          priceHeading: 'Pricing',
+          pFree: '<strong>Free</strong> — core auto-mask (5 scans/day) &amp; Keep ON across pages',
+          pPro: '<strong>Pro</strong> — $4.99 / mo · $29 / yr · $39 lifetime',
+          pSub: 'Includes a 7-day free Pro trial with no credit card required. Unlocks Clean Demo (Dummy) mode, Tab cloak, unlimited scans, Postal JP / Cards / IPv4, custom keywords, and per-site auto-protect.',
+          installHeading: 'Availability',
+          installDesc: 'Coming to the Chrome Web Store. Checkout and license keys are handled by Polar.sh.',
+          toggle: '日本語',
+        },
+        ja: {
+          navPricing: '料金',
+          navPrivacy: 'プライバシー',
+          navSupport: 'サポート',
+          heroTitle: '画面を共有しても、<br/>機密情報は見せない。',
+          heroDesc: 'Zoom・Google Meet・Loom の画面共有やスクショの前に、メール・売上金額・電話番号・郵便番号・APIキーを100%ローカル処理で自動ぼかし・ダミー置換する Chrome 拡張機能です。',
+          heroCta: 'Chrome に追加',
+          heroMeta: '基本無料 · 外部送信 0 バイト · MV3',
+          featHeading: '特長',
+          f1k: '100%ローカル処理',
+          f1v: 'ページ本文・スクショ・メールアドレス・URLはブラウザ外へ一切送信しません。アクセス解析やリモートコードも不使用。',
+          f2k: 'サイトを壊さない非破壊設計',
+          f2v: 'CSSぼかし・黒塗り・ダミー置換の3方式。入力欄の値を改変せず、復元時は完全に元の表示へ戻ります。',
+          f3k: '移動しても保護を維持',
+          f3v: 'スイッチONでリンク遷移・SPA画面遷移・リロード・別タブ切替時も自動でマスクを維持します。',
+          f4k: '日本・グローバル両対応',
+          f4v: '円（¥/円）・ドル/ユーロ/ポンド、日米電話番号、郵便番号、各種APIキー/JWT、Luhn検証済みカード番号、IPv4、カスタム語に対応。',
+          f5k: 'ショートカット対応',
+          f5v: 'Alt+Shift+V で即切替、Alt+Shift+P で要素指定ピッカーを起動します。',
+          priceHeading: '料金',
+          pFree: '<strong>無料プラン</strong> — 基本自動マスク（1日5回まで）＆移動時の保護維持',
+          pPro: '<strong>Pro</strong> — 月額 $4.99 · 年額 $29 · 買い切り $39',
+          pSub: 'カード不要の7日間無料Pro試用付き。ダミー置換モード・タブ偽装・無制限スキャン・郵便番号/カード/IPv4・カスタム語・サイト別自動保護を解放します。',
+          installHeading: '配布状況',
+          installDesc: 'Chrome ウェブストアにて公開準備中です。決済・ライセンスキーは Polar.sh を使用します。',
+          toggle: 'English',
+        },
+      };
+      let lang = (navigator.language || 'en').toLowerCase().startsWith('ja') ? 'ja' : 'en';
+      function applyLang() {
+        document.documentElement.lang = lang;
+        const dict = COPY[lang];
+        document.querySelectorAll('[data-i18n]').forEach((el) => {
+          const k = el.getAttribute('data-i18n');
+          if (dict[k]) el.innerHTML = dict[k];
+        });
+        document.getElementById('langBtn').textContent = dict.toggle;
+      }
+      document.getElementById('langBtn').addEventListener('click', () => {
+        lang = lang === 'en' ? 'ja' : 'en';
+        applyLang();
+      });
+      applyLang();
+    </script>
+  </body>
+</html>
