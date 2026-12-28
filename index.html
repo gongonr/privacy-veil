@@ -35,7 +35,7 @@
         </section>
 
         <figure class="showcase">
-          <img src="assets/hero.png" alt="PrivacyVeil before and after Clean Demo Mode comparison" />
+          <img id="heroImg" src="assets/hero-ja.png" alt="PrivacyVeil 自動マスク・ダミー置換 Before/After 比較" />
         </figure>
 
         <section class="section" id="features">
@@ -163,6 +163,13 @@
           if (dict[k]) el.innerHTML = dict[k];
         });
         document.getElementById('langBtn').textContent = dict.toggle;
+        const heroImg = document.getElementById('heroImg');
+        if (heroImg) {
+          heroImg.src = lang === 'ja' ? 'assets/hero-ja.png' : 'assets/hero.png';
+          heroImg.alt = lang === 'ja'
+            ? 'PrivacyVeil 自動マスク・ダミー置換 Before/After 比較'
+            : 'PrivacyVeil before and after Clean Demo Mode comparison';
+        }
       }
       document.getElementById('langBtn').addEventListener('click', () => {
         lang = lang === 'en' ? 'ja' : 'en';
